@@ -7,7 +7,7 @@
   --tomato:#d93a26;
   --tomato-hot:#ef5330;
   --crust:#e2a94f;
-  --sage:#8a7d6b;
+  --sage:#938673;
   --line:rgba(245,234,212,.16);
 }
 *{box-sizing:border-box}
@@ -154,3 +154,5 @@ footer.footline{padding:44px 18px 60px;background:var(--coal)}
 .slab{padding:110px 18px 90px;text-align:center}
 .slab h1{font-size:clamp(40px,8vw,72px);text-transform:uppercase;margin:0 0 14px;font-weight:900}
 .slab p{margin:0 auto 22px;color:var(--paper-dim)}
+
+form{max-width:760px;margin:0 auto}
